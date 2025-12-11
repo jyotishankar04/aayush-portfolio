@@ -60,7 +60,7 @@ function Hero() {
             <div className="absolute inset-4 rounded-full overflow-hidden border-4 border-background shadow-2xl">
               {/* REPLACE '/profile-pic.jpg' WITH YOUR ACTUAL IMAGE PATH */}
               <img 
-                src="/public/hero-profile-image.png" 
+                src="/hero-profile-image.png" 
                 alt="Ayush Kumar Gupta" 
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />
